@@ -91,15 +91,18 @@ For release steps, CI workflows, and Chrome Web Store setup, see [RELEASING.md](
 
 ## Support
 
-Frappe Vault Browser Extension is a free and open-source project maintained by [LUBUS](https://lubus.in/).
+This is an open-source project built and maintained by [LUBUS](https://lubus.in) in our own time alongside client work. We respond when we can, and clear, reproducible reports get the fastest answers.
 
-For bugs, feature requests, and community support, please use GitHub [Issues](https://github.com/lubusIN/frappe-vault-browser-extension/issues). Our team reviews and addresses issues based on availability and project priorities, so we cannot guarantee response or resolution timelines for community support.
-
-If your organization needs dedicated assistance, implementation help, customization, or priority support, get in touch with [LUBUS](https://lubus.in/contact-us).
+* **Community Help:** Have a question, hit a bug, or want to suggest a feature? [Open an issue](../../issues) or [start a discussion](../../discussions) and we’ll point you in the right direction.
+* **Commercial Support:** Need dedicated assistance, custom development, or priority support for your organization? [Book a call](https://book.lubus.in/).
+* **Sponsor:** This project stays open and free. If it saves you time or powers your work, [sponsoring on GitHub](https://github.com/sponsors/lubusIN) buys us more time to ship improvements, fix issues faster, and share more tools with the community.
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit issues or Pull Request.
+Contributions are welcome!
+
+* **Guidelines:** Review our [Contributing Guidelines](https://github.com/lubusIN/.github/blob/main/CONTRIBUTING.md) before getting started.
+* **Security:** Found a vulnerability? Please follow our [Security Policy](https://github.com/lubusIN/.github/blob/main/SECURITY.md) instead of opening a public issue.
 
 ## More Frappe Tools
 
@@ -109,14 +112,14 @@ Explore more open-source tools we're building for the Frappe ecosystem.
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/frappe-vault">
-        <img src="https://raw.githubusercontent.com/lubusIN/frappe-vault/main/.github/assets/logo.svg" alt="Frappe Vault" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/frappe-vault/main/.github/assets/logo.svg" alt="Frappe Vault" height="50">
       </a>
       <br>
       Manage secrets and passwords with Frappe.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/frappe-local">
-        <img src="https://raw.githubusercontent.com/lubusIN/frappe-local/main/.github/assets/logo.svg" alt="Frappe Local" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/frappe-local/main/.github/assets/logo.svg" alt="Frappe Local" height="50">
       </a>
       <br>
       Manage Frappe benches and sites visually.
@@ -126,14 +129,14 @@ Explore more open-source tools we're building for the Frappe ecosystem.
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/frappe-playground">
-        <img src="https://raw.githubusercontent.com/lubusIN/frappe-playground/main/.github/assets/logo.svg" alt="Frappe Playground" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/frappe-playground/main/.github/assets/logo.svg" alt="Frappe Playground" height="50">
       </a>
       <br>
       Run Frappe entirely in your browser.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/wp-frappe-data-store">
-        <img src="https://raw.githubusercontent.com/lubusIN/wp-frappe-data-store/main/.github/assets/logo.svg" alt="WP Frappe Data Store" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/wp-frappe-data-store/main/.github/assets/logo.svg" alt="WP Frappe Data Store" height="50">
       </a>
       <br>
       React Data store for WordPress.
